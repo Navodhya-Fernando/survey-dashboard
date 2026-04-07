@@ -1,0 +1,8 @@
+streamlit
+plotly
+pandas
+gspread
+google-auth
+python-dotenv
+streamlit-autorefresh
+numpy
